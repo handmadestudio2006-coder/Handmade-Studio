@@ -77,7 +77,7 @@
 </main>
 <footer><div class="wrap foot"><div><div class="brand">Handmade <span style="color:#f2b9c2">Studio</span></div><p>Made with love. Created with care.</p></div><div><p>WhatsApp: +91 93350 46229</p><p>Instagram: @handmade__studio__</p></div><p>© <span id="year"></span> Handmade Studio</p></div></footer>
 <script>
-  const WHATSAPP_NUMBER = "919335046229"; // Update this number if your business contact changes.
+  const WHATSAPP_NUMBER = "918429123652"; // Update this number if your business contact changes.
   function orderProduct(product){const message=`Hello Handmade Studio! I would like to order: ${product}. Please share the price and details.`;window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`,"_blank","noopener");}
   function sendOrder(event){event.preventDefault();const name=document.getElementById("customer").value.trim();const item=document.getElementById("item").value.trim();const quantity=document.getElementById("quantity").value;const details=document.getElementById("details").value.trim();const message=`Hello Handmade Studio! I would like to place an order.\nName: ${name}\nProduct: ${item}\nQuantity: ${quantity}\nDetails: ${details || "Not specified"}`;window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`,"_blank","noopener");}
   document.getElementById("year").textContent=new Date().getFullYear();
