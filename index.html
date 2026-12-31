@@ -108,7 +108,170 @@
   </div>
 
 </div>
+<style>
+/* HANDMADE BOUQUET COLLECTION */
 
+.bouquet-section {
+  width: 100%;
+  margin: 30px auto;
+  padding: 20px 0;
+  background: #fff7f9;
+  text-align: center;
+}
+
+.bouquet-heading {
+  color: #a95678;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.bouquet-subtitle {
+  color: #827575;
+  font-size: 16px;
+  margin-bottom: 22px;
+}
+
+.bouquet-slider {
+  display: flex;
+  overflow-x: auto;
+  gap: 18px;
+  padding: 10px 18px 25px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.bouquet-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.bouquet-card {
+  flex: 0 0 85%;
+  max-width: 350px;
+  background: white;
+  border: 1px solid #eadede;
+  border-radius: 25px;
+  overflow: hidden;
+  scroll-snap-align: center;
+}
+
+.bouquet-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: contain;
+  background: #f8eeee;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.bouquet-details {
+  padding: 18px 12px 25px;
+}
+
+.bouquet-details h3 {
+  color: #a95678;
+  font-size: 22px;
+  margin: 8px 0;
+}
+
+.bouquet-details p {
+  color: #827575;
+  font-size: 16px;
+}
+
+.bouquet-price {
+  color: #80636c;
+  font-size: 23px;
+  font-weight: bold;
+  margin-top: 18px;
+}
+
+.swipe-note {
+  color: #a95678;
+  font-size: 15px;
+  padding: 10px;
+}
+</style>
+
+<!-- THIRD PRODUCT: BOUQUET COLLECTION -->
+
+<section class="bouquet-section">
+
+  <h2 class="bouquet-heading">
+    💐 Handmade Bouquet Collection
+  </h2>
+
+  <p class="bouquet-subtitle">
+    Beautiful handmade flowers made with love ❤️
+  </p>
+
+  <p class="swipe-note">
+    Swipe left or right to explore our bouquets 💗
+  </p>
+
+  <div class="bouquet-slider">
+
+    <!-- PHOTO 1: Add bouquet-1.jpg in images folder -->
+    <div class="bouquet-card">
+      <img src="images/bouquet-1.jpg" alt="Bouquet 1">
+      <div class="bouquet-details">
+        <h3>🌸 Handmade Bouquet 1</h3>
+        <p>Beautiful handmade bouquet.</p>
+        <div class="bouquet-price">₹499/-</div>
+      </div>
+    </div>
+
+    <!-- PHOTO 2: Add bouquet-2.jpg in images folder -->
+    <div class="bouquet-card">
+      <img src="images/bouquet-2.jpg" alt="Bouquet 2">
+      <div class="bouquet-details">
+        <h3>🌷 Handmade Bouquet 2</h3>
+        <p>A lovely gift made with love.</p>
+        <div class="bouquet-price">₹___/-</div>
+      </div>
+    </div>
+
+    <!-- PHOTO 3: Add bouquet-3.jpg in images folder -->
+    <div class="bouquet-card">
+      <img src="images/bouquet-3.jpg" alt="Bouquet 3">
+      <div class="bouquet-details">
+        <h3>🌻 Handmade Bouquet 3</h3>
+        <p>Special handmade flower bouquet.</p>
+        <div class="bouquet-price">₹___/-</div>
+      </div>
+    </div>
+
+    <!-- PHOTO 4: Add bouquet-4.jpg in images folder -->
+    <div class="bouquet-card">
+      <img src="images/bouquet-4.jpg" alt="Bouquet 4">
+      <div class="bouquet-details">
+        <h3>🌹 Handmade Bouquet 4</h3>
+        <p>Perfect for gifting and special moments.</p>
+        <div class="bouquet-price">₹___/-</div>
+      </div>
+    </div>
+
+    <!-- PHOTO 5: Add bouquet-5.jpg in images folder -->
+    <div class="bouquet-card">
+      <img src="images/bouquet-5.jpg" alt="Bouquet 5">
+      <div class="bouquet-details">
+        <h3>💐 Handmade Bouquet 5</h3>
+        <p>Beautiful handcrafted flower bouquet.</p>
+        <div class="bouquet-price">₹___/-</div>
+      </div>
+    </div>
+
+    <!-- PHOTO 6: Add bouquet-6.jpg in images folder -->
+    <div class="bouquet-card">
+      <img src="images/bouquet-6.jpg" alt="Bouquet 6">
+      <div class="bouquet-details">
+        <h3>🌺 Handmade Bouquet 6</h3>
+        <p>Made specially with love.</p>
+        <div class="bouquet-price">₹___/-</div>
+      </div>
+    </div>
+
+  </div>
+</section>
 </body>
 </html>     
       <article class="product"><div class="photo">🧸</div><div class="product-info"><h3>Handmade Product 3</h3><p>Add a short description of your product here.</p><div class="product-bottom"><span class="price">Price on request</span><button class="small-btn" onclick="orderProduct('Handmade Product 3')">Order this</button></div></div></article>
