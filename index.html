@@ -1,303 +1,1015 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#fff8f6">
-  <title>Handmade Studio | Made with Love</title>
-  <meta name="description" content="Thoughtful handmade gifts, crafts and custom creations by Handmade Studio.">
-  <style>
-    :root{--ink:#342b2d;--muted:#786b6d;--pink:#f3d9dc;--rose:#b86f7c;--cream:#fff8f6;--white:#fff;--line:#eadfe0}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-    header{position:sticky;top:0;z-index:5;background:#fffaf8ee;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-    .nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Georgia,serif;font-size:1.35rem;font-weight:bold;letter-spacing:.2px}.brand span{color:var(--rose)}
-    nav{display:flex;gap:24px;font-size:.93rem;color:var(--muted)}nav a:hover{color:var(--rose)}
-    .btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:12px 20px;background:var(--rose);color:white;font-weight:700;cursor:pointer}
-    .btn.light{background:white;color:var(--rose);border:1px solid var(--line)}.btn:hover{filter:brightness(.96)}
-    .hero{padding:70px 0 58px;background:linear-gradient(120deg,#fff8f6,#f8e8e8 58%,#f3e8df)}
-    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.75rem;font-weight:bold;color:var(--rose)}
-    h1{font:clamp(2.7rem,6vw,4.7rem)/1.06 Georgia,serif;margin:13px 0 18px;max-width:650px}h1 em{color:var(--rose);font-weight:normal}
-    .hero p{max-width:500px;color:var(--muted);font-size:1.08rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
-    .hero-art{min-height:350px;border-radius:34px;background:linear-gradient(145deg,#f4dfe0,#ead6c9);display:grid;place-items:center;position:relative;overflow:hidden;border:8px solid #ffffff80}
-    .hero-art .flower{font-size:clamp(8rem,20vw,13rem);filter:drop-shadow(0 15px 10px #a77b7b33)}
-    .hero-note{position:absolute;bottom:20px;right:20px;background:#fffdf9;padding:12px 18px;border-radius:14px;font:italic 1rem Georgia,serif}
-    section{padding:68px 0}.section-head{text-align:center;margin-bottom:32px}.section-head h2{font:2.3rem Georgia,serif;margin:7px 0}.section-head p{color:var(--muted);margin:0}
-    .products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product{background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 8px 24px #5b353008}
-    .photo{height:220px;background:linear-gradient(135deg,#f8e8e8,#f2e8dc);display:grid;place-items:center;color:#9b777b;font-size:3rem}
-    .photo img{width:100%;height:100%;object-fit:cover;display:block}.product-info{padding:18px}.product h3{margin:0 0 5px;font:1.25rem Georgia,serif}.product p{margin:0 0 14px;color:var(--muted);font-size:.92rem}.product-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px}.price{font-weight:bold;color:var(--rose)}
-    .small-btn{border:1px solid var(--rose);color:var(--rose);background:white;border-radius:999px;padding:9px 13px;font-weight:bold;cursor:pointer}
-    .custom{background:#f5e6e5}.custom-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}.custom h2{font:2.4rem Georgia,serif;margin:8px 0}.custom p{color:var(--muted)}
-    .form-card{background:white;border:1px solid var(--line);padding:24px;border-radius:20px}.form-card label{display:block;font-size:.9rem;font-weight:bold;margin:12px 0 6px}
-    input,textarea,select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fffdfc;color:var(--ink)}textarea{min-height:90px;resize:vertical}
-    .form-card .btn{width:100%;margin-top:16px}.hint{font-size:.8rem;color:var(--muted)}
-    .about{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.about-box{padding:30px;border-radius:22px;background:white;border:1px solid var(--line)}.about-box h2{font:2rem Georgia,serif;margin-top:0}
-    footer{background:#392f31;color:#fff3f2;padding:34px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}.foot p{margin:5px 0;color:#d9c8c9;font-size:.9rem}.social{color:#ffdce1;font-weight:bold}
-    .notice{font-size:.82rem;color:var(--muted);text-align:center;margin-top:20px}
-    @media(max-width:760px){nav{display:none}.hero{padding:48px 0}.hero-grid,.custom-grid,.about{grid-template-columns:1fr}.hero-art{min-height:260px}.products{grid-template-columns:1fr 1fr}.photo{height:170px}}
-    @media(max-width:480px){.products{grid-template-columns:1fr}.photo{height:220px}.nav{height:62px}.brand{font-size:1.15rem}.section-head h2{font-size:2rem}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff8f6">
+<title>Handmade Studio | Made with Love</title>
+<meta name="description" content="Beautiful handmade gifts and pipe cleaner creations by Handmade Studio.">
+
+<style>
+:root{
+  --ink:#342b2d;
+  --muted:#786b6d;
+  --rose:#b86f7c;
+  --cream:#fff8f6;
+  --line:#eadfe0;
+}
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  scroll-behavior:smooth;
+  width:100%;
+}
+
+body{
+  width:100%;
+  min-width:320px;
+  overflow-x:hidden;
+  background:var(--cream);
+  color:var(--ink);
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.55;
+}
+
+img{
+  max-width:100%;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+.wrap{
+  width:92%;
+  max-width:1120px;
+  margin:0 auto;
+}
+
+/* HEADER */
+
+header{
+  position:sticky;
+  top:0;
+  z-index:100;
+  width:100%;
+  background:#fffaf8;
+  border-bottom:1px solid var(--line);
+}
+
+.nav{
+  min-height:68px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+}
+
+.brand{
+  font-family:Georgia,serif;
+  font-size:1.3rem;
+  font-weight:bold;
+  white-space:nowrap;
+}
+
+.brand span{
+  color:var(--rose);
+}
+
+nav{
+  display:flex;
+  gap:20px;
+  color:var(--muted);
+  font-size:.9rem;
+}
+
+.btn{
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  background:var(--rose);
+  color:white;
+  padding:12px 20px;
+  border:0;
+  border-radius:30px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.btn.light{
+  background:white;
+  color:var(--rose);
+  border:1px solid var(--line);
+}
+
+/* HERO */
+
+.hero{
+  width:100%;
+  padding:65px 0;
+  background:linear-gradient(120deg,#fff8f6,#f8e8e8 58%,#f3e8df);
+}
+
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  align-items:center;
+  gap:40px;
+}
+
+.eyebrow{
+  color:var(--rose);
+  font-size:.75rem;
+  font-weight:bold;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+h1{
+  font:clamp(2.5rem,6vw,4.5rem)/1.08 Georgia,serif;
+  margin:15px 0;
+}
+
+h1 em{
+  color:var(--rose);
+  font-weight:normal;
+}
+
+.hero p{
+  color:var(--muted);
+  font-size:1.05rem;
+  max-width:500px;
+}
+
+.actions{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:25px;
+}
+
+.hero-art{
+  min-height:350px;
+  border:8px solid #ffffff80;
+  border-radius:30px;
+  background:linear-gradient(145deg,#f4dfe0,#ead6c9);
+  display:grid;
+  place-items:center;
+  position:relative;
+}
+
+.flower{
+  font-size:clamp(8rem,20vw,13rem);
+}
+
+.hero-note{
+  position:absolute;
+  bottom:18px;
+  right:18px;
+  background:white;
+  padding:10px 16px;
+  border-radius:14px;
+  font:italic 1rem Georgia,serif;
+}
+
+/* GENERAL SECTIONS */
+
+section{
+  width:100%;
+  padding:65px 0;
+}
+
+.section-head{
+  text-align:center;
+  margin-bottom:35px;
+}
+
+.section-head h2{
+  font:2.2rem Georgia,serif;
+  margin:8px 0;
+}
+
+.section-head p{
+  color:var(--muted);
+}
+
+/* PRODUCT GRID */
+
+.products{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:25px;
+  align-items:stretch;
+}
+
+.product{
+  min-width:0;
+  width:100%;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:22px;
+  overflow:hidden;
+  box-shadow:0 8px 24px #5b353008;
+}
+
+.product-info{
+  padding:20px;
+}
+
+.product-info h3{
+  font:1.25rem Georgia,serif;
+  margin-bottom:8px;
+}
+
+.product-info p{
+  color:var(--muted);
+  font-size:.92rem;
+  margin:8px 0;
+}
+
+.price{
+  display:block;
+  color:var(--rose);
+  font-size:1.15rem;
+  font-weight:bold;
+  margin-top:15px;
+}
+
+/* BOW KEYCHAIN SLIDER */
+
+.photo-slider{
+  display:flex;
+  width:100%;
+  height:240px;
+  overflow-x:auto;
+  overflow-y:hidden;
+  scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+  background:#f8eeee;
+}
+
+.photo-slider::-webkit-scrollbar,
+.bouquet-slider::-webkit-scrollbar{
+  display:none;
+}
+
+.photo-slider img{
+  flex:0 0 100%;
+  width:100%;
+  min-width:100%;
+  height:240px;
+  object-fit:contain;
+  scroll-snap-align:start;
+  background:#f8eeee;
+}
+
+/* SUNFLOWER */
+
+.single-photo{
+  width:100%;
+  height:300px;
+  padding:12px;
+  background:#f8eeee;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.single-photo img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+
+/* BOUQUET COLLECTION */
+
+.bouquet-section{
+  width:100%;
+  padding:60px 0;
+  background:#fff7f9;
+}
+
+.bouquet-heading{
+  text-align:center;
+  color:#a95678;
+  font:2rem Georgia,serif;
+  margin-bottom:8px;
+}
+
+.bouquet-subtitle{
+  text-align:center;
+  color:var(--muted);
+  margin-bottom:10px;
+}
+
+.swipe-note{
+  text-align:center;
+  color:var(--rose);
+  font-size:.9rem;
+  margin-bottom:20px;
+}
+
+.bouquet-slider{
+  display:flex;
+  width:100%;
+  gap:18px;
+  padding:10px 4% 25px;
+  overflow-x:auto;
+  overflow-y:hidden;
+  scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+}
+
+.bouquet-card{
+  flex:0 0 300px;
+  min-width:0;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:22px;
+  overflow:hidden;
+  scroll-snap-align:center;
+  box-shadow:0 8px 20px #5b353008;
+}
+
+.bouquet-card img{
+  display:block;
+  width:100%;
+  height:300px;
+  object-fit:contain;
+  padding:10px;
+  background:#f8eeee;
+}
+
+.bouquet-details{
+  padding:18px;
+}
+
+.bouquet-details h3{
+  color:#a95678;
+  font:1.2rem Georgia,serif;
+}
+
+.bouquet-details p{
+  color:var(--muted);
+  font-size:.9rem;
+  margin-top:8px;
+}
+
+.bouquet-price{
+  color:var(--rose);
+  font-size:1.2rem;
+  font-weight:bold;
+  margin-top:15px;
+}
+
+/* CUSTOM ORDER */
+
+.custom{
+  background:#f5e6e5;
+}
+
+.custom-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:35px;
+  align-items:center;
+}
+
+.custom h2{
+  font:2.2rem Georgia,serif;
+  margin:10px 0;
+}
+
+.custom p{
+  color:var(--muted);
+  margin:12px 0;
+}
+
+.form-card{
+  background:white;
+  border:1px solid var(--line);
+  padding:25px;
+  border-radius:20px;
+}
+
+.form-card label{
+  display:block;
+  font-weight:bold;
+  font-size:.9rem;
+  margin:13px 0 6px;
+}
+
+input,textarea{
+  width:100%;
+  padding:12px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  font:inherit;
+  background:#fffdfc;
+  color:var(--ink);
+}
+
+textarea{
+  min-height:90px;
+  resize:vertical;
+}
+
+.form-card .btn{
+  width:100%;
+  margin-top:18px;
+}
+
+.hint{
+  color:var(--muted);
+  font-size:.8rem;
+  margin-top:10px;
+}
+
+/* ABOUT */
+
+.about{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+  align-items:center;
+}
+
+.about-box{
+  padding:30px;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:22px;
+}
+
+.about-box h2{
+  font:2rem Georgia,serif;
+  margin:10px 0;
+}
+
+.about p{
+  color:var(--muted);
+  margin:12px 0;
+}
+
+/* FOOTER */
+
+footer{
+  width:100%;
+  background:#392f31;
+  color:#fff3f2;
+  padding:35px 0;
+}
+
+.foot{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:20px;
+}
+
+.foot p{
+  color:#d9c8c9;
+  font-size:.9rem;
+  margin:5px 0;
+}
+
+.social{
+  color:#a65e6c;
+  font-weight:bold;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:760px){
+
+  .wrap{
+    width:92%;
+  }
+
+  nav{
+    display:none;
+  }
+
+  .hero{
+    padding:45px 0;
+  }
+
+  .hero-grid,
+  .custom-grid,
+  .about{
+    grid-template-columns:1fr;
+    gap:25px;
+  }
+
+  .hero-art{
+    min-height:260px;
+  }
+
+  .products{
+    grid-template-columns:1fr;
+    gap:22px;
+  }
+
+  .photo-slider,
+  .photo-slider img{
+    height:240px;
+  }
+
+  .single-photo{
+    height:300px;
+  }
+
+  .bouquet-card{
+    flex-basis:85%;
+    max-width:350px;
+  }
+
+  .bouquet-card img{
+    height:290px;
+  }
+
+  .section-head h2{
+    font-size:1.9rem;
+  }
+
+  .custom h2{
+    font-size:2rem;
+  }
+}
+
+@media(min-width:761px){
+
+  .bouquet-card{
+    flex-basis:320px;
+  }
+
+}
+
+</style>
 </head>
+
 <body>
-<header><div class="wrap nav">
-  <a class="brand" href="#home">Handmade <span>Studio</span></a>
-  <nav><a href="#home">Home</a><a href="#products">Products</a><a href="#custom">Custom Orders</a><a href="#about">About</a></nav>
-  <a class="btn" href="#custom">Order Now</a>
-</div></header>
-<main>
-  <section class="hero" id="home"><div class="wrap hero-grid">
-    <div><div class="eyebrow">Little things, made with love</div><h1>Handmade happiness, <em>just for you.</em></h1>
-      <p>Explore thoughtful handmade creations, pretty gifts and custom pieces made with care. Find something special for yourself or someone you love.</p>
-      <div class="actions"><a class="btn" href="#products">Explore Products</a><a class="btn light" href="#custom">Request a Custom Order</a></div>
-    </div>
-    <div class="hero-art" aria-label="Decorative handmade flower illustration"><div class="flower">🌷</div><div class="hero-note">Made by hand, from the heart</div></div>
-  </div></section>
-  <section id="products"><div class="wrap"><div class="section-head"><div class="eyebrow">Made for your moments</div><h2>Our Handmade Collection</h2><p>Browse the collection and message us to place your order.</p></div>
-    <div class="products">
-      <article class="product">
-  <div class="photo" style="padding:0; overflow:hidden;">
-    <div style="display:flex; overflow-x:auto; scroll-snap-type:x mandatory;">
 
-      <img src="file_000000006fc08211bf95296494b040b1.png"
-      alt="Purple Bow Keychain"
-      style="flex:0 0 100%; width:100%; height:220px; object-fit:contain; scroll-snap-align:start;">
+<!-- HEADER -->
 
-      <img src="file_00000000c26882118e3742fe5c1191c6.png"
-      alt="Pink Bow Keychain"
-      style="flex:0 0 100%; width:100%; height:220px; object-fit:contain; scroll-snap-align:start;">
+<header>
+<div class="wrap nav">
 
-      <img src="file_00000000daa08211b9c28c38c6178c05.png"
-      alt="Blue Bow Keychain"
-      style="flex:0 0 100%; width:100%; height:220px; object-fit:contain; scroll-snap-align:start;">
+<a class="brand" href="#home">Handmade <span>Studio</span></a>
 
-    </div>
-  </div>
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#custom">Custom Orders</a>
+<a href="#about">About</a>
+</nav>
 
-  <div class="product-info">
-    <h3>🎀 Handmade Bow & Pearl Keychain</h3>
-    <p>Beautiful handmade keychain with pearl decoration.</p>
-    <p>Available Colours: Purple, Pink & Blue</p>
-    <p>Swipe left or right to see designs ❤️</p>
-    <p class="price">₹79/-</p>
-  </div>
-</article>
-      
- <div class="product-card" style="width:100%;background:white;border-radius:30px;overflow:hidden;border:1px solid #eadede;margin:25px auto;text-align:center;">
-
-  <div style="width:100%;height:350px;background:#f8eeee;display:flex;justify-content:center;align-items:center;padding:12px;box-sizing:border-box;">
-    <img
-      src="IMG-20261229-WA0020.jpg.jpeg"
-      alt="Handmade Sunflower Keychain"
-      style="width:100%;height:100%;object-fit:contain;object-position:center;">
-  </div>
-
-  <div style="padding:25px 18px 35px;">
-    <h2 style="color:#a95678;font-size:27px;">
-      🌻 Sunflower Keychain
-    </h2>
-
-    <p style="color:#827575;font-size:18px;line-height:1.6;">
-      A cute handmade sunflower keychain,
-      beautifully crafted with love. Perfect
-      for gifting and everyday use. 💛
-    </p>
-
-    <h3 style="color:#80636c;font-size:24px;margin-top:25px;">
-      ₹89/-
-    </h3>
-  </div>
+<a class="btn" href="#custom">Order Now</a>
 
 </div>
-<style>
-/* HANDMADE BOUQUET COLLECTION */
+</header>
 
-.bouquet-section {
-  width: 100%;
-  margin: 30px auto;
-  padding: 20px 0;
-  background: #fff7f9;
-  text-align: center;
-}
+<main>
 
-.bouquet-heading {
-  color: #a95678;
-  font-size: 28px;
-  margin-bottom: 10px;
-}
+<!-- HERO -->
 
-.bouquet-subtitle {
-  color: #827575;
-  font-size: 16px;
-  margin-bottom: 22px;
-}
+<section class="hero" id="home">
 
-.bouquet-slider {
-  display: flex;
-  overflow-x: auto;
-  gap: 18px;
-  padding: 10px 18px 25px;
-  scroll-snap-type: x mandatory;
-  -webkit-overflow-scrolling: touch;
-}
+<div class="wrap hero-grid">
 
-.bouquet-slider::-webkit-scrollbar {
-  display: none;
-}
+<div>
 
-.bouquet-card {
-  flex: 0 0 85%;
-  max-width: 350px;
-  background: white;
-  border: 1px solid #eadede;
-  border-radius: 25px;
-  overflow: hidden;
-  scroll-snap-align: center;
-}
+<div class="eyebrow">Little things, made with love</div>
 
-.bouquet-card img {
-  width: 100%;
-  height: 320px;
-  object-fit: contain;
-  background: #f8eeee;
-  padding: 10px;
-  box-sizing: border-box;
-}
+<h1>Handmade happiness, <em>just for you.</em></h1>
 
-.bouquet-details {
-  padding: 18px 12px 25px;
-}
+<p>
+Explore thoughtful handmade creations, pretty gifts and custom pieces made with care. Find something special for yourself or someone you love.
+</p>
 
-.bouquet-details h3 {
-  color: #a95678;
-  font-size: 22px;
-  margin: 8px 0;
-}
+<div class="actions">
+<a class="btn" href="#products">Explore Products</a>
+<a class="btn light" href="#custom">Request a Custom Order</a>
+</div>
 
-.bouquet-details p {
-  color: #827575;
-  font-size: 16px;
-}
+</div>
 
-.bouquet-price {
-  color: #80636c;
-  font-size: 23px;
-  font-weight: bold;
-  margin-top: 18px;
-}
+<div class="hero-art">
+<div class="flower">🌷</div>
+<div class="hero-note">Made by hand, from the heart</div>
+</div>
 
-.swipe-note {
-  color: #a95678;
-  font-size: 15px;
-  padding: 10px;
-}
-</style>
-
-<!-- THIRD PRODUCT: BOUQUET COLLECTION -->
-
-<section class="bouquet-section">
-
-  <h2 class="bouquet-heading">
-    💐 Handmade Bouquet Collection
-  </h2>
-
-  <p class="bouquet-subtitle">
-    Beautiful handmade flowers made with love ❤️
-  </p>
-
-  <p class="swipe-note">
-    Swipe left or right to explore our bouquets 💗
-  </p>
-
-  <div class="bouquet-slider">
-
-    <!-- PHOTO 1: Add bouquet-1.jpg in images folder -->
-    <div class="bouquet-card">
-      <img src="file_00000000a4f491f6b59110b49b147395.png" alt="Bouquet 1">
-      <div class="bouquet-details">
-        <h3>🌸 Handmade Bouquet 1</h3>
-        <p>Beautiful handmade bouquet.</p>
-        <div class="bouquet-price">₹499/-</div>
-      </div>
-    </div>
-
-    <!-- PHOTO 2: Add bouquet-2.jpg in images folder -->
-    <div class="bouquet-card">
-      <img src="images/bouquet-2.jpg" alt="Bouquet 2">
-      <div class="bouquet-details">
-        <h3>🌷 Handmade Bouquet 2</h3>
-        <p>A lovely gift made with love.</p>
-        <div class="bouquet-price">₹___/-</div>
-      </div>
-    </div>
-
-    <!-- PHOTO 3: Add bouquet-3.jpg in images folder -->
-    <div class="bouquet-card">
-      <img src="images/bouquet-3.jpg" alt="Bouquet 3">
-      <div class="bouquet-details">
-        <h3>🌻 Handmade Bouquet 3</h3>
-        <p>Special handmade flower bouquet.</p>
-        <div class="bouquet-price">₹___/-</div>
-      </div>
-    </div>
-
-    <!-- PHOTO 4: Add bouquet-4.jpg in images folder -->
-    <div class="bouquet-card">
-      <img src="images/bouquet-4.jpg" alt="Bouquet 4">
-      <div class="bouquet-details">
-        <h3>🌹 Handmade Bouquet 4</h3>
-        <p>Perfect for gifting and special moments.</p>
-        <div class="bouquet-price">₹___/-</div>
-      </div>
-    </div>
-
-    <!-- PHOTO 5: Add bouquet-5.jpg in images folder -->
-    <div class="bouquet-card">
-      <img src="images/bouquet-5.jpg" alt="Bouquet 5">
-      <div class="bouquet-details">
-        <h3>💐 Handmade Bouquet 5</h3>
-        <p>Beautiful handcrafted flower bouquet.</p>
-        <div class="bouquet-price">₹___/-</div>
-      </div>
-    </div>
-
-    <!-- PHOTO 6: Add bouquet-6.jpg in images folder -->
-    <div class="bouquet-card">
-      <img src="images/bouquet-6.jpg" alt="Bouquet 6">
-      <div class="bouquet-details">
-        <h3>🌺 Handmade Bouquet 6</h3>
-        <p>Made specially with love.</p>
-        <div class="bouquet-price">₹___/-</div>
-      </div>
-    </div>
-
-  </div>
+</div>
 </section>
-</body>
-</html>     
-      <article class="product"><div class="photo">🧸</div><div class="product-info"><h3>Handmade Product 3</h3><p>Add a short description of your product here.</p><div class="product-bottom"><span class="price">Price on request</span><button class="small-btn" onclick="orderProduct('Handmade Product 3')">Order this</button></div></div></article>
-      <article class="product"><div class="photo">💐</div><div class="product-info"><h3>Handmade Product 4</h3><p>Add a short description of your product here.</p><div class="product-bottom"><span class="price">Price on request</span><button class="small-btn" onclick="orderProduct('Handmade Product 4')">Order this</button></div></div></article>
-      <article class="product"><div class="photo">🪡</div><div class="product-info"><h3>Handmade Product 5</h3><p>Add a short description of your product here.</p><div class="product-bottom"><span class="price">Price on request</span><button class="small-btn" onclick="orderProduct('Handmade Product 5')">Order this</button></div></div></article>
-      <article class="product"><div class="photo">🎁</div><div class="product-info"><h3>Custom Gift</h3><p>Tell us your idea and we can discuss a custom creation.</p><div class="product-bottom"><span class="price">Price on request</span><button class="small-btn" onclick="orderProduct('Custom Gift')">Order this</button></div></div></article>
-    </div>
-    <p class="notice">Product names, photos, descriptions and prices are starter placeholders. Replace them with your actual products before sharing the website.</p>
-  </div></section>
-  <section class="custom" id="custom"><div class="wrap custom-grid">
-    <div><div class="eyebrow">Your idea, handmade</div><h2>Want something made just for you?</h2><p>Share the product you like, quantity and any custom details. You can send the request directly on WhatsApp, or use the quick-order buttons on each product.</p><p><strong>Order process:</strong> Send your request → confirm availability and price with us → discuss delivery and payment directly.</p></div>
-    <form class="form-card" onsubmit="sendOrder(event)"><h3 style="font-family:Georgia,serif;margin:0">Quick Order Form</h3>
-      <label for="customer">Your name</label><input id="customer" required placeholder="Enter your name">
-      <label for="item">Product / item</label><input id="item" required placeholder="What would you like to order?">
-      <label for="quantity">Quantity</label><input id="quantity" type="number" min="1" value="1" required>
-      <label for="details">Custom details (optional)</label><textarea id="details" placeholder="Colour, size, design or any other details"></textarea>
-      <button class="btn" type="submit">Send Order on WhatsApp</button><div class="hint">This opens WhatsApp with your order details. Your order is not submitted until you press Send in WhatsApp.</div>
-    </form>
-  </div></section>
-  <section id="about"><div class="wrap about"><div class="about-box"><div class="eyebrow">A little about us</div><h2>Creativity in every detail.</h2><p>Handmade Studio celebrates thoughtful, creative and carefully made pieces. Thank you for supporting handmade work and small creative businesses.</p></div><div><h2 style="font:2rem Georgia,serif">Let's make something lovely.</h2><p style="color:var(--muted)">For product enquiries, custom requests and order updates, reach out to us on WhatsApp or Instagram.</p><p><strong>Instagram:</strong> <a class="social" style="color:#a65e6c" href="https://www.instagram.com/handmade__studio__/" target="_blank" rel="noopener">@handmade__studio__</a></p><a class="btn" href="https://wa.me/919335046229" target="_blank" rel="noopener">Chat on WhatsApp</a></div></div></section>
+
+
+<!-- PRODUCT COLLECTION -->
+
+<section id="products">
+
+<div class="wrap">
+
+<div class="section-head">
+<div class="eyebrow">Made for your moments</div>
+<h2>Our Handmade Collection</h2>
+<p>Browse the collection and message us to place your order.</p>
+</div>
+
+<div class="products">
+
+<!-- PRODUCT 1: BOW KEYCHAIN -->
+
+<article class="product">
+
+<div class="photo-slider">
+
+<img src="file_000000006fc08211bf95296494b040b1.png"
+alt="Purple Bow Keychain">
+
+<img src="file_00000000c26882118e3742fe5c1191c6.png"
+alt="Pink Bow Keychain">
+
+<img src="file_00000000daa08211b9c28c38c6178c05.png"
+alt="Blue Bow Keychain">
+
+</div>
+
+<div class="product-info">
+
+<h3>🎀 Handmade Bow & Pearl Keychain</h3>
+
+<p>Beautiful handmade keychain with pearl decoration.</p>
+
+<p>Available Colours: Purple, Pink & Blue</p>
+
+<p>Swipe left or right to see designs ❤️</p>
+
+<span class="price">₹79/-</span>
+
+</div>
+</article>
+
+
+<!-- PRODUCT 2: SUNFLOWER KEYCHAIN -->
+
+<article class="product">
+
+<div class="single-photo">
+
+<img src="IMG-20261229-WA0020.jpg.jpeg"
+alt="Handmade Sunflower Keychain">
+
+</div>
+
+<div class="product-info">
+
+<h3>🌻 Sunflower Keychain</h3>
+
+<p>
+A cute handmade sunflower keychain, beautifully crafted with love. Perfect for gifting and everyday use. 💛
+</p>
+
+<span class="price">₹89/-</span>
+
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+
+<!-- PRODUCT 3: BOUQUET COLLECTION -->
+
+<section class="bouquet-section" id="bouquets">
+
+<div class="wrap">
+
+<h2 class="bouquet-heading">
+💐 Handmade Bouquet Collection
+</h2>
+
+<p class="bouquet-subtitle">
+Beautiful handmade flowers made with love ❤️
+</p>
+
+<p class="swipe-note">
+Swipe left or right to explore our bouquets 💗
+</p>
+
+</div>
+
+<div class="bouquet-slider">
+
+<!-- BOUQUET 1 -->
+
+<div class="bouquet-card">
+
+<img src="file_00000000a4f491f6b59110b49b147395.png"
+alt="Handmade Bouquet 1">
+
+<div class="bouquet-details">
+
+<h3>🌸 Handmade Bouquet 1</h3>
+
+<p>Beautiful handmade bouquet.</p>
+
+<div class="bouquet-price">₹499/-</div>
+
+</div>
+</div>
+
+
+<!-- BOUQUET 2 -->
+
+<div class="bouquet-card">
+
+<img src="images/bouquet-2.jpg"
+alt="Handmade Bouquet 2">
+
+<div class="bouquet-details">
+
+<h3>🌷 Handmade Bouquet 2</h3>
+
+<p>A lovely gift made with love.</p>
+
+<div class="bouquet-price">Price on request</div>
+
+</div>
+</div>
+
+
+<!-- BOUQUET 3 -->
+
+<div class="bouquet-card">
+
+<img src="images/bouquet-3.jpg"
+alt="Handmade Bouquet 3">
+
+<div class="bouquet-details">
+
+<h3>🌻 Handmade Bouquet 3</h3>
+
+<p>Special handmade flower bouquet.</p>
+
+<div class="bouquet-price">Price on request</div>
+
+</div>
+</div>
+
+
+<!-- BOUQUET 4 -->
+
+<div class="bouquet-card">
+
+<img src="images/bouquet-4.jpg"
+alt="Handmade Bouquet 4">
+
+<div class="bouquet-details">
+
+<h3>🌹 Handmade Bouquet 4</h3>
+
+<p>Perfect for gifting and special moments.</p>
+
+<div class="bouquet-price">Price on request</div>
+
+</div>
+</div>
+
+
+<!-- BOUQUET 5 -->
+
+<div class="bouquet-card">
+
+<img src="images/bouquet-5.jpg"
+alt="Handmade Bouquet 5">
+
+<div class="bouquet-details">
+
+<h3>💐 Handmade Bouquet 5</h3>
+
+<p>Beautiful handcrafted flower bouquet.</p>
+
+<div class="bouquet-price">Price on request</div>
+
+</div>
+</div>
+
+
+<!-- BOUQUET 6 -->
+
+<div class="bouquet-card">
+
+<img src="images/bouquet-6.jpg"
+alt="Handmade Bouquet 6">
+
+<div class="bouquet-details">
+
+<h3>🌺 Handmade Bouquet 6</h3>
+
+<p>Made specially with love.</p>
+
+<div class="bouquet-price">Price on request</div>
+
+</div>
+</div>
+
+</div>
+</section>
+
+
+<!-- CUSTOM ORDER -->
+
+<section class="custom" id="custom">
+
+<div class="wrap custom-grid">
+
+<div>
+
+<div class="eyebrow">Your idea, handmade</div>
+
+<h2>Want something made just for you?</h2>
+
+<p>
+Share the product you like, quantity and any custom details. You can send the request directly on WhatsApp.
+</p>
+
+<p>
+<strong>Order process:</strong> Send your request → confirm availability and price → discuss delivery and payment.
+</p>
+
+</div>
+
+<form class="form-card" onsubmit="sendOrder(event)">
+
+<h3 style="font-family:Georgia,serif">
+Quick Order Form
+</h3>
+
+<label for="customer">Your name</label>
+<input id="customer" required placeholder="Enter your name">
+
+<label for="item">Product / item</label>
+<input id="item" required placeholder="What would you like to order?">
+
+<label for="quantity">Quantity</label>
+<input id="quantity" type="number" min="1" value="1" required>
+
+<label for="details">Custom details (optional)</label>
+<textarea id="details" placeholder="Colour, size, design or other details"></textarea>
+
+<button class="btn" type="submit">
+Send Order on WhatsApp
+</button>
+
+<div class="hint">
+Your order is sent only after you press Send in WhatsApp.
+</div>
+
+</form>
+
+</div>
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<div class="wrap about">
+
+<div class="about-box">
+
+<div class="eyebrow">A little about us</div>
+
+<h2>Creativity in every detail.</h2>
+
+<p>
+Handmade Studio celebrates thoughtful, creative and carefully made pieces. Thank you for supporting handmade work and small creative businesses.
+</p>
+
+</div>
+
+<div>
+
+<h2 style="font:2rem Georgia,serif">
+Let's make something lovely.
+</h2>
+
+<p>
+For product enquiries, custom requests and order updates, reach out to us on WhatsApp or Instagram.
+</p>
+
+<p>
+<strong>Instagram:</strong>
+<a class="social"
+href="https://www.instagram.com/handmade__studio__/"
+target="_blank" rel="noopener">
+@handmade__studio__
+</a>
+</p>
+
+<a class="btn"
+href="https://wa.me/918429123652"
+target="_blank" rel="noopener">
+Chat on WhatsApp
+</a>
+
+</div>
+
+</div>
+</section>
+
 </main>
-<footer><div class="wrap foot"><div><div class="brand">Handmade <span style="color:#f2b9c2">Studio</span></div><p>Made with love. Created with care.</p></div><div><p>WhatsApp: +91 8429123652</p><p>Instagram: @handmade__studio__</p></div><p>© <span id="year"></span> Handmade Studio</p></div></footer>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="wrap foot">
+
+<div>
+<div class="brand">
+Handmade <span style="color:#f2b9c2">Studio</span>
+</div>
+<p>Made with love. Created with care.</p>
+</div>
+
+<div>
+<p>WhatsApp: +91 8429123652</p>
+<p>Instagram: @handmade__studio__</p>
+</div>
+
+<p>© <span id="year"></span> Handmade Studio</p>
+
+</div>
+</footer>
+
+
+<!-- WHATSAPP ORDER SCRIPT -->
+
 <script>
-  const WHATSAPP_NUMBER = "918429123652"; // Update this number if your business contact changes.
-  function orderProduct(product){const message=`Hello Handmade Studio! I would like to order: ${product}. Please share the price and details.`;window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`,"_blank","noopener");}
-  function sendOrder(event){event.preventDefault();const name=document.getElementById("customer").value.trim();const item=document.getElementById("item").value.trim();const quantity=document.getElementById("quantity").value;const details=document.getElementById("details").value.trim();const message=`Hello Handmade Studio! I would like to place an order.\nName: ${name}\nProduct: ${item}\nQuantity: ${quantity}\nDetails: ${details || "Not specified"}`;window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`,"_blank","noopener");}
-  document.getElementById("year").textContent=new Date().getFullYear();
+
+const WHATSAPP_NUMBER = "918429123652";
+
+function orderProduct(product){
+
+const message =
+`Hello Handmade Studio!
+I would like to order: ${product}.
+Please share the price and details.`;
+
+window.open(
+`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`,
+"_blank"
+);
+
+}
+
+function sendOrder(event){
+
+event.preventDefault();
+
+const name = document.getElementById("customer").value.trim();
+
+const item = document.getElementById("item").value.trim();
+
+const quantity = document.getElementById("quantity").value;
+
+const details = document.getElementById("details").value.trim();
+
+const message =
+`Hello Handmade Studio!
+I would like to place an order.
+
+Name: ${name}
+Product: ${item}
+Quantity: ${quantity}
+Details: ${details || "Not specified"}`;
+
+window.open(
+`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`,
+"_blank"
+);
+
+}
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
 </script>
-</body></html>
+
+</body>
+</html>
+    
+  
